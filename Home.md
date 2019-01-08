@@ -1,0 +1,1 @@
+Docker template for Ether-1 SN/MN

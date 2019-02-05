@@ -1,1 +1,1 @@
-Docker template for Ether-1 SN/MN
+Docker template for Ether-1 Service Node

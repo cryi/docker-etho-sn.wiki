@@ -1,6 +1,7 @@
 To setup Ether-1 SN/MN ASAP:
-1. 1. `git clone "https://github.com/cryi/AMS.git" etho && cd etho`
-   2. `chmod +x ./ams`
+1. - `git clone "https://github.com/cryi/AMS.git" etho-sn && cd etho-sn && chmod +x ./ams`
+<br>or
+   - `wget https://github.com/cryi/AMS/archive/master.zip && unzip -o master.zip && mv ./AMS-master etho-sn && cd etho-sn && chmod +x ./ams`
 
 \# as root or with sudo
 
